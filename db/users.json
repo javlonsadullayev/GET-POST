@@ -1,0 +1,52 @@
+[
+    {
+        "id": 1,
+        "full_name": "Javlon Sa'dullayev",
+        "email": "javlonsadullayev@gmail.com"
+    },
+    {
+        "id": 2,
+        "full_name": "Dostonbek Qodirov",
+        "email": "dostonbekqodirov@gmail.com"
+    },
+    {
+        "id": 3,
+        "full_name": "Azizbek Murodov",
+        "email": "azizbekmurodov@gmail.com"
+    },
+    {
+        "id": 4,
+        "full_name": "Omonbek Tashkentov",
+        "email": "omonbeqtashkentov@gmail.com"
+    },
+    {
+        "id": 5,
+        "full_name": "Shodiyorbek Abduqahhorov",
+        "email": "shodiyorbekabduqahhorov@gmail.com"
+    },
+    {
+        "id": 6,
+        "full_name": "Farrukhbek Isroilov",
+        "email": "farrukhbekisroilov@gmail.com"
+    },
+    {
+        "id": 7,
+        "full_name": "Xurshidbek Salohov",
+        "email": "xurshidbeksalohov@gmail.com"
+    },
+    {
+        "id": 8,
+        "full_name": "Dilshodbek Murodov",
+        "email": "dilshodbekmurodov@gmail.com"
+    },
+    {
+        "id": 9,
+        "full_name": "Boburbek Sattarov",
+        "email": "boburbeqsattarov@gmail.com"
+    },
+    {
+        "id": 10,
+        "full_name": "Javohirbek Tursunov",
+        "email": "javohirbeqtursunov@gmail.com"
+    }
+]
